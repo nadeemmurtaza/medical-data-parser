@@ -1,2 +1,2 @@
 # medical-data-parser
-A Python tool to parse HL7 messages and anonymize patient data for HIPAA compliance. (This hits all the buzzwords).
+Prototype Python utility for parsing HL7 messages and anonymizing clinical text fields.
